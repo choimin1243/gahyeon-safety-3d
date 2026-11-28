@@ -1,0 +1,25 @@
+{
+  "url": "https://choimin1243.github.io/gahyeon-safety-3d/",
+  "date": "2026-11-28T13:34:39.036Z",
+  "errors": [],
+  "warnings": [],
+  "httpFailures": [],
+  "checks": [
+    "공개 주소 HTTP 200·페이지 식별·WebGL 학교 주변 장면",
+    "배포본 첫 미션: 대기·좌우 확인·오답 재시도·실제 이동·배지 획득",
+    "배포본 상공·낮·노을·밤 전환",
+    "배포본 네트워크 차단 후 새로고침·배지 보존·2번 미션 이어하기",
+    "공개 태블릿 수정본: 가려지지 않은 상호작용 버튼·실제 탭으로 미션 시작"
+  ],
+  "httpStatus": 200,
+  "stats": {
+    "buildings": 230,
+    "trees": 4292,
+    "roads": 822
+  },
+  "screenshot": "shots/deployed.png",
+  "cache": [
+    "gahyeon-safety-e942c4c77a53"
+  ],
+  "passed": true
+}

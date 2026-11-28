@@ -65,6 +65,7 @@ npm test
 
 - `scripts/test-game.mjs`: 잠금·오답·중복 보상·대기·이동·저장 규칙.
 - `scripts/verify.mjs`: 10개 미션 전 과정을 UI와 실제 키보드 이동으로 완료, 모바일 터치, 저장·복구·오프라인, 화면·콘솔·네트워크 검증.
+- `scripts/verify-touch.mjs`: 태블릿·모바일 상호작용 버튼 노출과 실제 탭 회귀 검사.
 - `scripts/verify-deployed.mjs`: 공개 Pages의 로딩·첫 미션 완료·저장·오프라인 확인.
 - `shots/*.png`와 `shots/*verification.json`: 검증 근거.
 
@@ -75,6 +76,8 @@ npm test
 인천가현초는 **염곡로 417**, OSM 학교 영역 **931715759**입니다. 약 2.1×2.0km 범위의 건물 230개와 도로 822개를 사용했습니다. 기존 고촌 작업에서 받은 Geofabrik 2026-11-27 대한민국 PBF를 재사용해 추가 Overpass 요청·원본 다운로드 없이 추출했습니다. [자세한 지도 출처](data/README.md).
 
 건물 윤곽·도로는 실제 OSM 데이터입니다. 외관·일부 높이·가로수·가로등은 절차적 표현이며, 본관 높이 16m도 추정입니다. **미션 시설·위험 상황·대피 지점은 교육용 가상 설정**이며 실제 통학로·위험지점·대피소나 학교 공식 서비스가 아닙니다. 실제 현장 행동은 교사·보호자와 학교의 안내를 따릅니다.
+
+재추출은 `scripts/extract-map.py`를 사용합니다. `osmium`과 `shapely`가 설치된 Python이 필요하며, 이번 작업의 입력 파일은 `/tmp/gochon-south-korea.osm.pbf`이며 `python scripts/extract-map.py /경로/원본.osm.pbf`처럼 명시적으로 전달합니다. 원본 PBF는 대용량이므로 저장소에 포함하지 않습니다.
 
 ## 라이선스
 
